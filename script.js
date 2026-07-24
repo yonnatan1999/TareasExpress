@@ -88,7 +88,7 @@ document.addEventListener('DOMContentLoaded', function () {
   }, observerOptions);
 
   var animatedElements = document.querySelectorAll(
-    '.service-card, .step-card, .project-card, .pricing-card, .testimonial-card, .contact-info-card'
+    '.service-card, .step-card, .project-card, .pricing-card, .contact-info-card'
   );
 
   animatedElements.forEach(function (el) {
