@@ -1,21 +1,22 @@
 :root {
-  --primary: #2563EB;
-  --primary-dark: #1E40AF;
+  --primary: #3B82F6;
+  --primary-dark: #2563EB;
   --accent: #FBBF24;
   --accent-dark: #F59E0B;
-  --bg: #F9FAFB;
-  --bg-white: #FFFFFF;
-  --text: #1F2937;
-  --text-light: #6B7280;
-  --text-lighter: #9CA3AF;
-  --border: #E5E7EB;
+  --bg: #0F172A;
+  --bg-card: #1E293B;
+  --bg-input: #334155;
+  --text: #F1F5F9;
+  --text-light: #94A3B8;
+  --text-lighter: #64748B;
+  --border: #334155;
   --success: #10B981;
   --whatsapp: #25D366;
   --whatsapp-dark: #128C7E;
-  --shadow: 0 1px 3px rgba(0,0,0,0.1), 0 1px 2px rgba(0,0,0,0.06);
-  --shadow-md: 0 4px 6px rgba(0,0,0,0.07), 0 2px 4px rgba(0,0,0,0.06);
-  --shadow-lg: 0 10px 15px rgba(0,0,0,0.1), 0 4px 6px rgba(0,0,0,0.05);
-  --shadow-xl: 0 20px 25px rgba(0,0,0,0.1), 0 10px 10px rgba(0,0,0,0.04);
+  --shadow: 0 1px 3px rgba(0,0,0,0.3), 0 1px 2px rgba(0,0,0,0.2);
+  --shadow-md: 0 4px 6px rgba(0,0,0,0.3), 0 2px 4px rgba(0,0,0,0.2);
+  --shadow-lg: 0 10px 15px rgba(0,0,0,0.3), 0 4px 6px rgba(0,0,0,0.2);
+  --shadow-xl: 0 20px 25px rgba(0,0,0,0.4), 0 10px 10px rgba(0,0,0,0.2);
   --radius: 12px;
   --radius-lg: 16px;
   --transition: all 0.3s ease;
@@ -62,7 +63,7 @@ img {
   left: 0;
   right: 0;
   z-index: 1000;
-  background: rgba(255,255,255,0.95);
+  background: rgba(15,23,42,0.95);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border);
   transition: var(--transition);
@@ -181,7 +182,7 @@ img {
 }
 
 .btn-secondary {
-  background: var(--bg-white);
+  background: var(--bg-card);
   color: var(--primary);
   border: 2px solid var(--primary);
 }
@@ -228,7 +229,7 @@ img {
 /* ===================== HERO ===================== */
 .hero {
   padding: 140px 0 100px;
-  background: linear-gradient(135deg, var(--bg) 0%, #EBF2FF 50%, var(--bg) 100%);
+  background: linear-gradient(135deg, var(--bg) 0%, #1E293B 50%, var(--bg) 100%);
   overflow: hidden;
 }
 
@@ -350,7 +351,7 @@ img {
 /* ===================== SERVICES ===================== */
 .services {
   padding: 100px 0;
-  background: var(--bg-white);
+  background: var(--bg);
 }
 
 .services-grid {
@@ -360,7 +361,7 @@ img {
 }
 
 .service-card {
-  background: var(--bg);
+  background: var(--bg-card);
   border-radius: var(--radius-lg);
   padding: 32px;
   transition: var(--transition);
@@ -486,7 +487,7 @@ img {
 /* ===================== PROJECTS ===================== */
 .projects {
   padding: 100px 0;
-  background: var(--bg-white);
+  background: var(--bg-card);
 }
 
 .projects-grid {
@@ -500,7 +501,7 @@ img {
   overflow: hidden;
   border: 1px solid var(--border);
   transition: var(--transition);
-  background: var(--bg);
+  background: var(--bg-card);
 }
 
 .project-card:hover {
@@ -560,7 +561,7 @@ img {
 
 .project-tags span {
   padding: 4px 12px;
-  background: rgba(37,99,235,0.1);
+  background: rgba(59,130,246,0.15);
   color: var(--primary);
   border-radius: 50px;
   font-size: 0.8rem;
@@ -581,7 +582,7 @@ img {
 }
 
 .pricing-card {
-  background: var(--bg-white);
+  background: var(--bg-card);
   border-radius: var(--radius-lg);
   padding: 32px 24px;
   text-align: center;
@@ -597,7 +598,7 @@ img {
 
 .pricing-card-featured {
   border: 2px solid var(--accent);
-  background: linear-gradient(180deg, rgba(251,191,36,0.05), var(--bg-white));
+  background: linear-gradient(180deg, rgba(251,191,36,0.05), var(--bg-card));
 }
 
 .pricing-badge {
@@ -678,7 +679,7 @@ img {
 
 .payment-method {
   margin-top: 60px;
-  background: var(--bg-white);
+  background: var(--bg-card);
   border-radius: var(--radius-lg);
   padding: 40px;
   text-align: center;
@@ -709,6 +710,7 @@ img {
   padding: 24px;
   background: var(--bg);
   border-radius: var(--radius);
+  border: 1px solid var(--border);
 }
 
 .payment-icon {
@@ -750,7 +752,7 @@ img {
 /* ===================== TESTIMONIALS ===================== */
 .testimonials {
   padding: 100px 0;
-  background: var(--bg-white);
+  background: var(--bg);
 }
 
 .testimonials-grid {
@@ -760,7 +762,7 @@ img {
 }
 
 .testimonial-card {
-  background: var(--bg);
+  background: var(--bg-card);
   border-radius: var(--radius-lg);
   padding: 32px;
   border: 1px solid var(--border);
@@ -833,7 +835,7 @@ img {
 }
 
 .contact-form {
-  background: var(--bg-white);
+  background: var(--bg-card);
   border-radius: var(--radius-lg);
   padding: 40px;
   border: 1px solid var(--border);
@@ -861,7 +863,7 @@ img {
   font-size: 0.95rem;
   font-family: inherit;
   transition: var(--transition);
-  background: var(--bg);
+  background: var(--bg-input);
   color: var(--text);
 }
 
@@ -884,7 +886,7 @@ img {
 }
 
 .contact-info-card {
-  background: var(--bg-white);
+  background: var(--bg-card);
   border-radius: var(--radius-lg);
   padding: 28px;
   border: 1px solid var(--border);
@@ -918,7 +920,7 @@ img {
 
 /* ===================== FOOTER ===================== */
 .footer {
-  background: var(--text);
+  background: #0B1120;
   color: white;
   padding: 50px 0;
   text-align: center;
@@ -1002,7 +1004,7 @@ img {
     top: 70px;
     left: 0;
     right: 0;
-    background: var(--bg-white);
+    background: var(--bg-card);
     flex-direction: column;
     padding: 20px;
     gap: 16px;
